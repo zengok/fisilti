@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Fışıltı Parfüm",
+    "slug": "fisilti",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6B2FA0"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fisilti.parfum"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6B2FA0"
+      },
+      "package": "com.fisilti.parfum"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
